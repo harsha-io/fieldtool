@@ -2,7 +2,8 @@ name: Flutter APK Build
 
 on:
 push:
-branches: [ main ]
+branches:
+- main
 workflow_dispatch:
 
 jobs:
@@ -16,7 +17,7 @@ steps:
   - name: Setup Java
     uses: actions/setup-java@v4
     with:
-      distribution: 'temurin'
+      distribution: temurin
       java-version: '17'
 
   - name: Setup Flutter
